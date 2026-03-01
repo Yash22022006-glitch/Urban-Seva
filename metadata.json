@@ -1,0 +1,8 @@
+{
+  "name": "UrbanSeva Smart Civic Kiosk tablet",
+  "description": "An AI-powered smart civic services kiosk for managing utility bills, municipality complaints, and budget tracking with multilingual support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
